@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SHREE SHYAM Construction & Consultancy — Website
 
 A premium, animated React + Vite + Tailwind CSS website for SHREE SHYAM
@@ -81,3 +82,6 @@ becomes available, for a sharper result at large sizes.
 `src/components/Seo.jsx` renders meta tags, Open Graph, Twitter Card and
 LocalBusiness + Breadcrumb JSON-LD for every page. `public/robots.txt` and
 `public/sitemap.xml` are ready to edit once the site has a live domain.
+=======
+# shree-shyam-construction
+>>>>>>> 6136402bad871fb281e2c87b59a0e37c2422bd77
